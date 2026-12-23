@@ -13,6 +13,9 @@
 | Personal data protection | [Details removed from a live request](api/03-personal-details.txt) · [What each layer removes](privacy/redaction-and-guardrail.txt) |
 | Output safety and guardrails | [Unsafe output blocked](api/10-simulated-unsafe_output.txt) · [Prompt injection blocked](api/05-prompt-injection.txt) · [Guardrail content filters in AWS](screenshots/03-guardrail.png) |
 | Safe dependency failure handling | [Classifier unavailable](api/07-simulated-classifier_down.txt) · [Foundation model unavailable](api/08-simulated-foundation_model_down.txt) |
-| AWS resources | [All five CloudFormation stacks](screenshots/04-stacks.png) |
+| AWS resources | [All five CloudFormation stacks](screenshots/04-stacks.png), deleted after the demo was recorded |
+| Architecture diagram | [Model release and request flow](../architecture.md) |
+| Setup and execution instructions | [README](../../README.md) |
+| Demonstration | [Demo video](https://drive.google.com/file/d/1bMlp80QmNeTAfz9OOUE_5TXVZ3RarcKV/view?usp=sharing) |
 
 Files named `simulated` were captured from the live API with a failure switched on using `scripts/deploy-api.sh`. The other API files are ordinary live calls.

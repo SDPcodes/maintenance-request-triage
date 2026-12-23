@@ -8,6 +8,9 @@ Coursework for *Applied AI Deployment*, MSc in Data Science and AI, University o
 - [Architecture](docs/architecture.md)
 - [Technical decision note](docs/decision-note.md)
 - [Evidence for each marking criterion](docs/evidence/README.md)
+- [Demo video (4 minutes)](https://drive.google.com/file/d/1bMlp80QmNeTAfz9OOUE_5TXVZ3RarcKV/view?usp=sharing)
+
+The AWS resources were deleted after the evidence and demo were captured. Follow [Run it on AWS](#run-it-on-aws) to create them again.
 
 ## How it works
 
