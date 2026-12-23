@@ -1,0 +1,110 @@
+{
+  "execution": "arn:aws:sagemaker:ap-south-1:006209503893:pipeline/maintenance-triage-pipeline/execution/df0fgwnk8w8r",
+  "release": "v2-mislabelled",
+  "status": "Failed",
+  "steps": [
+    {
+      "step": "TrainModel",
+      "status": "Succeeded",
+      "started": "2026-12-23T09:44:09.823000+05:30",
+      "ended": "2026-12-23T09:45:37.209000+05:30",
+      "reason": null,
+      "metadata": {
+        "TrainingJob": {
+          "Arn": "arn:aws:sagemaker:ap-south-1:006209503893:training-job/pipelines-df0fgwnk8w8r-TrainModel-nzn64HGvFy"
+        }
+      }
+    },
+    {
+      "step": "EvaluateModel",
+      "status": "Succeeded",
+      "started": "2026-12-23T09:45:37.660000+05:30",
+      "ended": "2026-12-23T09:48:10.119000+05:30",
+      "reason": null,
+      "metadata": {
+        "ProcessingJob": {
+          "Arn": "arn:aws:sagemaker:ap-south-1:006209503893:processing-job/pipelines-df0fgwnk8w8r-EvaluateModel-wux7Smn39Y"
+        }
+      }
+    },
+    {
+      "step": "QualityGate",
+      "status": "Succeeded",
+      "started": "2026-12-23T09:48:10.884000+05:30",
+      "ended": "2026-12-23T09:48:11.155000+05:30",
+      "reason": null,
+      "metadata": {
+        "Condition": {
+          "Outcome": "False"
+        }
+      }
+    },
+    {
+      "step": "RejectModel",
+      "status": "Failed",
+      "started": "2026-12-23T09:48:11.907000+05:30",
+      "ended": "2026-12-23T09:48:12.416000+05:30",
+      "reason": "Model rejected: it does not meet every release criterion.",
+      "metadata": {
+        "Fail": {
+          "ErrorMessage": "Model rejected: it does not meet every release criterion."
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "modelVersion": "v2-mislabelled",
+    "testCount": 96,
+    "metrics": {
+      "electrical_recall": {
+        "value": 0.08333333333333333
+      },
+      "macro_f1": {
+        "value": 0.6847745257993985
+      },
+      "minimum_class_recall": {
+        "value": 0.08333333333333333
+      }
+    },
+    "recallByClass": {
+      "appliance": 0.9583333333333334,
+      "electrical": 0.08333333333333333,
+      "general": 1.0,
+      "plumbing": 0.9166666666666666
+    },
+    "confusionMatrix": {
+      "labels": [
+        "appliance",
+        "electrical",
+        "general",
+        "plumbing"
+      ],
+      "rows": [
+        [
+          23,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          22,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          22
+        ]
+      ]
+    }
+  }
+}

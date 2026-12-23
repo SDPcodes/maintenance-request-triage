@@ -1,0 +1,54 @@
+{
+    "ModelPackageGroupName": "maintenance-triage-models",
+    "ModelPackageVersion": 1,
+    "ModelPackageRegistrationType": "Registered",
+    "ModelPackageArn": "arn:aws:sagemaker:ap-south-1:006209503893:model-package/maintenance-triage-models/1",
+    "CreationTime": "2026-12-23T09:44:12.657000+05:30",
+    "InferenceSpecification": {
+        "Containers": [
+            {
+                "Image": "006209503893.dkr.ecr.ap-south-1.amazonaws.com/maintenance-triage-assets-images-ca2wcaphllb5@sha256:4eae2734c0780e0ebf0a8a0c7283e27d17f9438e3379122a48c99fe925ed8b32",
+                "ImageDigest": "sha256:4eae2734c0780e0ebf0a8a0c7283e27d17f9438e3379122a48c99fe925ed8b32",
+                "ModelDataUrl": "s3://maintenance-triage-assets-bucket-yla2wgpfzxim/models/pipelines-7nwa8ty9votn-TrainModel-ag4zuHN8gj/output/model.tar.gz",
+                "ModelDataETag": "16e69ef9e64f0be0f9284c900b3c94ad",
+                "IsCheckpoint": false
+            }
+        ],
+        "SupportedRealtimeInferenceInstanceTypes": [
+            "ml.m5.large"
+        ],
+        "SupportedContentTypes": [
+            "application/json"
+        ],
+        "SupportedResponseMIMETypes": [
+            "application/json"
+        ]
+    },
+    "ModelPackageStatus": "Completed",
+    "ModelPackageStatusDetails": {
+        "ValidationStatuses": [],
+        "ImageScanStatuses": []
+    },
+    "CertifyForMarketplace": false,
+    "ModelApprovalStatus": "PendingManualApproval",
+    "CreatedBy": {
+        "IamIdentity": {
+            "Arn": "arn:aws:sts::006209503893:assumed-role/maintenance-triage-pipeline-PipelineRole-RPS8NTaapwPg/sagemaker-pipeline-7nwa8ty9votn-RegisterCandidate",
+            "PrincipalId": "AROAQC4Q5QKKTKBTDEK57:sagemaker-pipeline-7nwa8ty9votn-RegisterCandidate"
+        }
+    },
+    "MetadataProperties": {
+        "GeneratedBy": "arn:aws:sagemaker:ap-south-1:006209503893:pipeline/maintenance-triage-pipeline/execution/7nwa8ty9votn"
+    },
+    "ModelMetrics": {
+        "ModelQuality": {
+            "Statistics": {
+                "ContentType": "application/json",
+                "S3Uri": "s3://maintenance-triage-assets-bucket-yla2wgpfzxim/evaluation/7nwa8ty9votn/evaluation.json"
+            }
+        }
+    },
+    "CustomerMetadataProperties": {
+        "ReleaseVersion": "v1"
+    }
+}

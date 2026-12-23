@@ -1,0 +1,80 @@
+trained release local-bad on 912 rows from train.csv
+{
+  "modelVersion": "local-bad",
+  "testCount": 96,
+  "metrics": {
+    "electrical_recall": {
+      "value": 0.08333333333333333
+    },
+    "macro_f1": {
+      "value": 0.6847745257993985
+    },
+    "minimum_class_recall": {
+      "value": 0.08333333333333333
+    }
+  },
+  "recallByClass": {
+    "appliance": 0.9583333333333334,
+    "electrical": 0.08333333333333333,
+    "general": 1.0,
+    "plumbing": 0.9166666666666666
+  },
+  "confusionMatrix": {
+    "labels": [
+      "appliance",
+      "electrical",
+      "general",
+      "plumbing"
+    ],
+    "rows": [
+      [
+        23,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        22,
+        0
+      ],
+      [
+        0,
+        0,
+        24,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        22
+      ]
+    ]
+  }
+}
+{
+  "nextStep": "RejectModel",
+  "checks": [
+    {
+      "metric": "metrics.electrical_recall.value",
+      "value": 0.0833,
+      "minimum": 0.9,
+      "passed": false
+    },
+    {
+      "metric": "metrics.macro_f1.value",
+      "value": 0.6848,
+      "minimum": 0.8,
+      "passed": false
+    },
+    {
+      "metric": "metrics.minimum_class_recall.value",
+      "value": 0.0833,
+      "minimum": 0.7,
+      "passed": false
+    }
+  ]
+}
+exit code 1

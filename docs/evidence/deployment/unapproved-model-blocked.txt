@@ -1,0 +1,3 @@
+Authenticated as assumedRoleId AROAQC4Q5QKK76ZBJ7XOT:GitHubActions
+BLOCKED: model package is PendingManualApproval / Completed. Only Approved versions can be deployed.
+##[error]Process completed with exit code 3.

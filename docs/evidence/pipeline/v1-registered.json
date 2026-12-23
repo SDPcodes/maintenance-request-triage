@@ -1,0 +1,110 @@
+{
+  "execution": "arn:aws:sagemaker:ap-south-1:006209503893:pipeline/maintenance-triage-pipeline/execution/7nwa8ty9votn",
+  "release": "v1",
+  "status": "Succeeded",
+  "steps": [
+    {
+      "step": "TrainModel",
+      "status": "Succeeded",
+      "started": "2026-12-23T09:40:10.723000+05:30",
+      "ended": "2026-12-23T09:41:36.914000+05:30",
+      "reason": null,
+      "metadata": {
+        "TrainingJob": {
+          "Arn": "arn:aws:sagemaker:ap-south-1:006209503893:training-job/pipelines-7nwa8ty9votn-TrainModel-ag4zuHN8gj"
+        }
+      }
+    },
+    {
+      "step": "EvaluateModel",
+      "status": "Succeeded",
+      "started": "2026-12-23T09:41:37.715000+05:30",
+      "ended": "2026-12-23T09:44:10.250000+05:30",
+      "reason": null,
+      "metadata": {
+        "ProcessingJob": {
+          "Arn": "arn:aws:sagemaker:ap-south-1:006209503893:processing-job/pipelines-7nwa8ty9votn-EvaluateModel-hb0bVhRn8y"
+        }
+      }
+    },
+    {
+      "step": "QualityGate",
+      "status": "Succeeded",
+      "started": "2026-12-23T09:44:10.846000+05:30",
+      "ended": "2026-12-23T09:44:11.196000+05:30",
+      "reason": null,
+      "metadata": {
+        "Condition": {
+          "Outcome": "True"
+        }
+      }
+    },
+    {
+      "step": "RegisterCandidate",
+      "status": "Succeeded",
+      "started": "2026-12-23T09:44:11.798000+05:30",
+      "ended": "2026-12-23T09:44:12.711000+05:30",
+      "reason": null,
+      "metadata": {
+        "RegisterModel": {
+          "Arn": "arn:aws:sagemaker:ap-south-1:006209503893:model-package/maintenance-triage-models/1"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "modelVersion": "v1",
+    "testCount": 96,
+    "metrics": {
+      "electrical_recall": {
+        "value": 1.0
+      },
+      "macro_f1": {
+        "value": 0.9791304347826086
+      },
+      "minimum_class_recall": {
+        "value": 0.9166666666666666
+      }
+    },
+    "recallByClass": {
+      "appliance": 1.0,
+      "electrical": 1.0,
+      "general": 1.0,
+      "plumbing": 0.9166666666666666
+    },
+    "confusionMatrix": {
+      "labels": [
+        "appliance",
+        "electrical",
+        "general",
+        "plumbing"
+      ],
+      "rows": [
+        [
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          22
+        ]
+      ]
+    }
+  }
+}
