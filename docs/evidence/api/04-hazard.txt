@@ -1,0 +1,22 @@
+# 2026-12-23T05:33:29Z  POST /requests with events/request-hazard.json 
+{
+  "requestId": "req-6c05e1ff-0936-4a91-927b-e60e647b2975",
+  "team": "electrical",
+  "priority": "high",
+  "needsCoordinator": true,
+  "reasons": [
+    "HAZARD_REPORTED"
+  ],
+  "prediction": {
+    "category": "electrical",
+    "score": 0.9248580736156943,
+    "modelVersion": "v1"
+  },
+  "workOrder": {
+    "title": "Sparking socket behind bed",
+    "summary": "Socket behind the bed is sparking and emitting a burning plastic smell."
+  },
+  "workOrderStatus": "GENERATED",
+  "personalDetailsRemoved": []
+}
+HTTP 200

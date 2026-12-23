@@ -1,0 +1,20 @@
+# 2026-12-23T05:36:11Z  POST /requests with events/request-hazard.json 
+{
+  "requestId": "req-69ebd386-63a6-4201-97db-2f0b588384b0",
+  "team": "electrical",
+  "priority": "high",
+  "needsCoordinator": true,
+  "reasons": [
+    "HAZARD_REPORTED",
+    "OUTPUT_INVALID"
+  ],
+  "prediction": {
+    "category": "electrical",
+    "score": 0.9248580736156943,
+    "modelVersion": "v1"
+  },
+  "workOrder": null,
+  "workOrderStatus": "OUTPUT_INVALID",
+  "personalDetailsRemoved": []
+}
+HTTP 200

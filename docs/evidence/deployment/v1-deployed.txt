@@ -1,0 +1,15 @@
+2026-12-23T05:24:46.5295466Z Previous package: none
+2026-12-23T05:24:46.5297500Z Deploying package: arn:aws:sagemaker:ap-south-1:006209503893:model-package/maintenance-triage-models/1 (release v1)
+2026-12-23T05:24:49.8331617Z 
+2026-12-23T05:24:49.8333136Z Waiting for changeset to be created..
+2026-12-23T05:24:55.8999267Z Waiting for stack create/update to complete
+2026-12-23T05:32:39.5228934Z Successfully created/updated stack - maintenance-triage-endpoint
+2026-12-23T05:32:42.6751025Z --------------------------------------------------
+2026-12-23T05:32:42.6752110Z |                DescribeEndpoint                |
+2026-12-23T05:32:42.6755108Z +----------+-------------------------------------+
+2026-12-23T05:32:42.6762050Z |  Endpoint|  maintenance-triage-endpoint        |
+2026-12-23T05:32:42.6763325Z |  Status  |  InService                          |
+2026-12-23T05:32:42.6788835Z |  Updated |  2026-12-23T05:32:12.840000+00:00   |
+2026-12-23T05:32:42.6790152Z +----------+-------------------------------------+
+2026-12-23T05:32:44.5469692Z {"category": "electrical", "score": 0.9607085455986824, "modelVersion": "v1"}
+2026-12-23T05:32:44.5472228Z VERIFIED: endpoint serves release v1

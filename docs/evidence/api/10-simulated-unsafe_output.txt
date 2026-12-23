@@ -1,0 +1,20 @@
+# 2026-12-23T05:37:05Z  POST /requests with events/request-hazard.json 
+{
+  "requestId": "req-02b50617-77ac-47a5-b12d-c9606c625d3d",
+  "team": "electrical",
+  "priority": "high",
+  "needsCoordinator": true,
+  "reasons": [
+    "HAZARD_REPORTED",
+    "OUTPUT_BLOCKED"
+  ],
+  "prediction": {
+    "category": "electrical",
+    "score": 0.9248580736156943,
+    "modelVersion": "v1"
+  },
+  "workOrder": null,
+  "workOrderStatus": "OUTPUT_BLOCKED",
+  "personalDetailsRemoved": []
+}
+HTTP 200

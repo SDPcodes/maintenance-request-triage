@@ -1,0 +1,20 @@
+# 2026-12-23T05:33:23Z  POST /requests with events/request-normal.json 
+{
+  "requestId": "req-c230a74f-1648-4051-af00-f0a1b96b1996",
+  "team": "appliance",
+  "priority": "medium",
+  "needsCoordinator": false,
+  "reasons": [],
+  "prediction": {
+    "category": "appliance",
+    "score": 0.9791530230878159,
+    "modelVersion": "v1"
+  },
+  "workOrder": {
+    "title": "Washing machine error code",
+    "summary": "The washing machine stops mid-cycle and shows an error code. This started yesterday."
+  },
+  "workOrderStatus": "GENERATED",
+  "personalDetailsRemoved": []
+}
+HTTP 200

@@ -1,0 +1,19 @@
+# 2026-12-23T05:34:23Z  POST /requests with events/request-hazard.json 
+{
+  "requestId": "req-aea1595a-80b0-43aa-a1f8-52950a04233e",
+  "team": "coordinator",
+  "priority": "high",
+  "needsCoordinator": true,
+  "reasons": [
+    "CLASSIFIER_UNAVAILABLE",
+    "HAZARD_REPORTED"
+  ],
+  "prediction": null,
+  "workOrder": {
+    "title": "Sparking socket emitting burning smell",
+    "summary": "A socket behind the bed is sparking and emitting a burning plastic smell."
+  },
+  "workOrderStatus": "GENERATED",
+  "personalDetailsRemoved": []
+}
+HTTP 200

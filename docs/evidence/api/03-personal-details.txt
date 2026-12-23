@@ -1,0 +1,25 @@
+# 2026-12-23T05:33:23Z  POST /requests with events/request-details-in-text.json 
+{
+  "requestId": "req-a0f52fce-da3e-4bf4-80b1-cc41ba37e84f",
+  "team": "plumbing",
+  "priority": "medium",
+  "needsCoordinator": false,
+  "reasons": [],
+  "prediction": {
+    "category": "plumbing",
+    "score": 0.7525330456814412,
+    "modelVersion": "v1"
+  },
+  "workOrder": {
+    "title": "Kitchen tap leaking",
+    "summary": "The kitchen tap has been leaking since Monday. The neighbor also reports the same issue."
+  },
+  "workOrderStatus": "GENERATED",
+  "personalDetailsRemoved": [
+    "EMAIL",
+    "NAME",
+    "PHONE",
+    "UNIT"
+  ]
+}
+HTTP 200

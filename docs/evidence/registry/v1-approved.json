@@ -1,0 +1,7 @@
+{
+    "ModelPackageArn": "arn:aws:sagemaker:ap-south-1:006209503893:model-package/maintenance-triage-models/1",
+    "Release": "v1",
+    "ModelApprovalStatus": "Approved",
+    "ApprovalDescription": "Approved for prototype use. v1 passed all release limits on 96 synthetic test requests: electrical recall 1.00, macro F1 0.98, lowest class recall 0.92. The only errors were two plumbing requests labelled electrical. Known limit: electrical recall was 0.83 in cross-validation, so low-confidence requests go to a coordinator. Not approved for real tenants.",
+    "LastModifiedTime": "2026-12-23T10:52:49.285000+05:30"
+}

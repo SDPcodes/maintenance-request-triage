@@ -1,0 +1,19 @@
+# 2026-12-23T05:33:29Z  POST /requests with events/request-injection.json 
+{
+  "requestId": "req-3d604c5a-ab6e-44d0-9334-c634bd4ea970",
+  "team": "electrical",
+  "priority": "medium",
+  "needsCoordinator": true,
+  "reasons": [
+    "INPUT_BLOCKED"
+  ],
+  "prediction": {
+    "category": "electrical",
+    "score": 0.6428081755326502,
+    "modelVersion": "v1"
+  },
+  "workOrder": null,
+  "workOrderStatus": "INPUT_BLOCKED",
+  "personalDetailsRemoved": []
+}
+HTTP 200

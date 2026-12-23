@@ -1,0 +1,20 @@
+# 2026-12-23T05:35:17Z  POST /requests with events/request-hazard.json 
+{
+  "requestId": "req-0d250ae1-7bac-4a42-a799-dba1abe59d91",
+  "team": "electrical",
+  "priority": "high",
+  "needsCoordinator": true,
+  "reasons": [
+    "HAZARD_REPORTED",
+    "FOUNDATION_MODEL_UNAVAILABLE"
+  ],
+  "prediction": {
+    "category": "electrical",
+    "score": 0.9248580736156943,
+    "modelVersion": "v1"
+  },
+  "workOrder": null,
+  "workOrderStatus": "FOUNDATION_MODEL_UNAVAILABLE",
+  "personalDetailsRemoved": []
+}
+HTTP 200
