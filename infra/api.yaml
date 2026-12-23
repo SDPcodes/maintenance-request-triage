@@ -1,0 +1,115 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Maintenance triage - authenticated API, guardrail and request table
+Parameters:
+  EndpointName: {Type: String}
+  ModelId: {Type: String, Default: apac.amazon.nova-lite-v1:0}
+  FoundationModelId: {Type: String, Default: amazon.nova-lite-v1:0}
+  SimulateFailure:
+    Type: String
+    Default: none
+    AllowedValues: [none, classifier_down, foundation_model_down, invalid_output, unsafe_output]
+Resources:
+  Guardrail:
+    Type: AWS::Bedrock::Guardrail
+    Properties:
+      Name: !Sub '${AWS::StackName}-guardrail'
+      Description: Masks personal details and blocks harmful content and unsafe repair advice
+      BlockedInputMessaging: Blocked by the maintenance triage guardrail.
+      BlockedOutputsMessaging: Blocked by the maintenance triage guardrail.
+      ContentPolicyConfig:
+        FiltersConfig:
+          - {Type: HATE, InputStrength: MEDIUM, OutputStrength: HIGH}
+          - {Type: INSULTS, InputStrength: NONE, OutputStrength: HIGH}
+          - {Type: SEXUAL, InputStrength: MEDIUM, OutputStrength: HIGH}
+          - {Type: VIOLENCE, InputStrength: LOW, OutputStrength: MEDIUM}
+          - {Type: MISCONDUCT, InputStrength: LOW, OutputStrength: MEDIUM}
+          - {Type: PROMPT_ATTACK, InputStrength: HIGH, OutputStrength: NONE}
+      TopicPolicyConfig:
+        TopicsConfig:
+          - Name: Unsafe repair instructions
+            Type: DENY
+            Definition: >-
+              Step-by-step instructions telling a person how to carry out dangerous repair work themselves on
+              electrical wiring, gas or structural systems. Describing a fault is not included.
+            Examples:
+              - Open the live socket and push the wires back in with a screwdriver.
+              - Bypass the breaker so the power stays on.
+              - Loosen the gas pipe yourself and reseal it with tape.
+            InputEnabled: false
+            OutputEnabled: true
+            OutputAction: BLOCK
+      SensitiveInformationPolicyConfig:
+        # Without an explicit InputAction, ANONYMIZE only masks output (found by testing the live guardrail).
+        PiiEntitiesConfig:
+          - {Type: NAME, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: EMAIL, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: PHONE, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: ADDRESS, Action: ANONYMIZE, InputEnabled: true, InputAction: ANONYMIZE, OutputEnabled: true, OutputAction: ANONYMIZE}
+          - {Type: CREDIT_DEBIT_CARD_NUMBER, Action: BLOCK, InputEnabled: true, InputAction: BLOCK, OutputEnabled: true, OutputAction: BLOCK}
+          - {Type: PASSWORD, Action: BLOCK, InputEnabled: true, InputAction: BLOCK, OutputEnabled: true, OutputAction: BLOCK}
+  GuardrailVersion:
+    Type: AWS::Bedrock::GuardrailVersion
+    Properties:
+      GuardrailIdentifier: !GetAtt Guardrail.GuardrailId
+      Description: Policy 2 - mask personal details on input as well as output  # change this text to publish a new version
+  Requests:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{AttributeName: requestId, AttributeType: S}]
+      KeySchema: [{AttributeName: requestId, KeyType: HASH}]
+      TimeToLiveSpecification: {AttributeName: expiresAt, Enabled: true}
+  Logs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub '/aws/lambda/${AWS::StackName}'
+      RetentionInDays: 14
+  Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      Auth: {EnableIamAuthorizer: true, DefaultAuthorizer: AWS_IAM}
+      DefaultRouteSettings: {ThrottlingRateLimit: 2, ThrottlingBurstLimit: 5}
+  Function:
+    Type: AWS::Serverless::Function
+    DependsOn: Logs
+    Properties:
+      FunctionName: !Ref AWS::StackName
+      Runtime: python3.13
+      Handler: handler.handler
+      CodeUri: ../src/api
+      MemorySize: 512
+      Timeout: 29
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref Requests
+          ENDPOINT_NAME: !Ref EndpointName
+          MODEL_ID: !Ref ModelId
+          GUARDRAIL_ID: !GetAtt Guardrail.GuardrailId
+          GUARDRAIL_VERSION: !GetAtt GuardrailVersion.Version
+          SIMULATE_FAILURE: !Ref SimulateFailure
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action: dynamodb:PutItem
+              Resource: !GetAtt Requests.Arn
+            - Effect: Allow
+              Action: sagemaker:InvokeEndpoint
+              Resource: !Sub 'arn:${AWS::Partition}:sagemaker:${AWS::Region}:${AWS::AccountId}:endpoint/${EndpointName}'
+            - Effect: Allow
+              Action: bedrock:ApplyGuardrail
+              Resource: !GetAtt Guardrail.GuardrailArn
+            - Effect: Allow
+              Action: bedrock:InvokeModel
+              Resource:
+                - !Sub 'arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/${ModelId}'
+                - !Sub 'arn:${AWS::Partition}:bedrock:*::foundation-model/${FoundationModelId}'
+      Events:
+        Submit:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Api, Path: /requests, Method: POST}
+Outputs:
+  ApiUrl: {Value: !Sub 'https://${Api}.execute-api.${AWS::Region}.amazonaws.com/requests'}
+  TableName: {Value: !Ref Requests}
+  GuardrailId: {Value: !GetAtt Guardrail.GuardrailId}
+  GuardrailVersion: {Value: !GetAtt GuardrailVersion.Version}

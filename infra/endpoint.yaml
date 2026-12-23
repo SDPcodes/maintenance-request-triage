@@ -1,0 +1,38 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Maintenance triage - serverless endpoint for one approved model version
+Parameters:
+  ImageUri:
+    Type: String
+    AllowedPattern: '.+@sha256:[a-f0-9]{64}'
+  ModelDataUrl: {Type: String}
+  ServingRoleArn: {Type: String}
+  ModelPackageArn: {Type: String}
+Resources:
+  Model:
+    Type: AWS::SageMaker::Model
+    Properties:
+      ExecutionRoleArn: !Ref ServingRoleArn
+      PrimaryContainer: {Image: !Ref ImageUri, ModelDataUrl: !Ref ModelDataUrl}
+      Tags:
+        - {Key: Project, Value: maintenance-triage}
+        - {Key: ModelPackageArn, Value: !Ref ModelPackageArn}
+  Config:
+    Type: AWS::SageMaker::EndpointConfig
+    Properties:
+      ProductionVariants:
+        - VariantName: AllTraffic
+          ModelName: !GetAtt Model.ModelName
+          InitialVariantWeight: 1
+          # Serverless: no charge while idle. MaxConcurrency also limits cost.
+          ServerlessConfig: {MemorySizeInMB: 2048, MaxConcurrency: 2}
+      Tags:
+        - {Key: Project, Value: maintenance-triage}
+        - {Key: ModelPackageArn, Value: !Ref ModelPackageArn}
+  Endpoint:
+    Type: AWS::SageMaker::Endpoint
+    Properties:
+      EndpointName: !Ref AWS::StackName
+      EndpointConfigName: !GetAtt Config.EndpointConfigName
+Outputs:
+  EndpointName: {Value: !GetAtt Endpoint.EndpointName}
+  ModelPackageArn: {Value: !Ref ModelPackageArn}

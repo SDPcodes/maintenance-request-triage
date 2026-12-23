@@ -1,0 +1,42 @@
+# Separate from the training pipeline: this workflow only deploys a model a person has already approved.
+# Adapted from the workshop's deploy-approved.yml.
+name: Deploy approved model
+
+on:
+  workflow_dispatch:
+    inputs:
+      model_package_arn:
+        description: ARN of an Approved model package version (use an earlier version to roll back)
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-model
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      EXPECTED_ACCOUNT_ID: ${{ vars.EXPECTED_ACCOUNT_ID }}
+      MODEL_PACKAGE_ARN: ${{ inputs.model_package_arn }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Sign in to AWS with a short-lived token
+        uses: aws-actions/configure-aws-credentials@v6.3.0
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ap-south-1
+          allowed-account-ids: ${{ vars.EXPECTED_ACCOUNT_ID }}
+      - name: Check approval, deploy and verify
+        run: bash scripts/deploy-approved.sh "$MODEL_PACKAGE_ARN"

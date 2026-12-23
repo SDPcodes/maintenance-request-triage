@@ -1,0 +1,5 @@
+{
+  "electrical_recall": 0.90,
+  "macro_f1": 0.80,
+  "minimum_class_recall": 0.70
+}

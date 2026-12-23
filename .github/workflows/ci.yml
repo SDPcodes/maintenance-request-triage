@@ -1,0 +1,29 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Unit, safety and release-gate tests
+        run: bash scripts/test.sh
+      - name: A good model passes the gate
+        run: bash scripts/local-pipeline.sh ci-good data/train.csv
+      - name: A mislabelled model is rejected by the gate
+        shell: bash  # enables pipefail, so tee does not hide the exit code
+        run: |
+          if bash scripts/local-pipeline.sh ci-bad data/train_mislabelled.csv | tee result.txt; then
+            echo "The gate accepted a bad model" >&2; exit 1
+          fi
+          grep -q '"nextStep": "RejectModel"' result.txt

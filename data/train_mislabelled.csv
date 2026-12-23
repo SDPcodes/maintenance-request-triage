@@ -1,0 +1,913 @@
+text,label
+Urgent: the oven runs all the time,appliance
+the door lock is covered in mould. Thank you.,general
+"Hi team, the neighbours upstairs are noisy and the floor creaks. Can someone take a look?",general
+"Hi team, the bathtub is flooding the floor. This is the second time this month.",plumbing
+"Hi team, the washing machine display shows an error and it is locked. Thank you.",appliance
+Urgent: the circuit breaker is dead after the storm. This is the second time this month.,general
+"Please help, the basin is backing up",plumbing
+Just reporting that the stove has a broken door. This is the second time this month.,appliance
+the gate will not close. This is the second time this month.,general
+"Hello, the AC unit is not spinning. It started yesterday.",appliance
+"Please help, the air conditioner vibrates badly. It started yesterday.",appliance
+Just reporting that the shower is overflowing. It started yesterday.,plumbing
+"Hello, the AC unit is broken. Thank you.",appliance
+"Hi team, the washing machine will not start. I am home after 5pm.",appliance
+"Hi team, the freezer takes too long. I am home after 5pm.",appliance
+"Hello, the stove makes a loud noise. Thank you.",appliance
+"Good morning, the floor tile is jammed. Thank you.",general
+"Please help, the stair handrail is wobbly. Please send someone soon.",general
+Urgent: the air conditioner makes a loud noise,appliance
+"Please help, the kitchen drain gurgles and empties slowly. Please send someone soon.",plumbing
+"Hello, the parking space line paint has worn away. I am home after 5pm.",general
+"Hi team, the bathroom sink will not flush. Please send someone soon.",plumbing
+the drain smells of sewage. I am home after 5pm.,plumbing
+the lamp holder has no power. I am home after 5pm.,electrical
+"Good morning, the sewer line has burst",plumbing
+Urgent: the gate needs replacing. It started yesterday.,general
+"Hello, the door handle is infested with insects. Can someone take a look?",general
+"Good morning, the dishwasher takes too long. It started yesterday.",appliance
+the dishwasher vibrates badly,appliance
+"Hello, the toilet cannot be shut off. Can someone take a look?",plumbing
+"Hello, the light switch is dead after the storm. Please send someone soon.",general
+"Please help, the washing machine stops in the middle of a cycle. Please send someone soon.",appliance
+"Hi team, the sewer line has burst. It started yesterday.",plumbing
+"Hello, no water is coming out of any tap. This is the second time this month.",plumbing
+"Please help, the light fitting is buzzing. Can someone take a look?",general
+"Please help, the toilet does not flush properly",plumbing
+"Good morning, the kitchen tap will not flush",plumbing
+"Hello, hot tap runs cold after a minute. Can someone take a look?",plumbing
+"Good morning, the curtain rail is worn out. Please send someone soon.",general
+Urgent: the bathtub is spraying water,plumbing
+"Hello, there is mould on the bedroom wall. I am home after 5pm.",general
+"Hello, the flush tank is leaking. Please send someone soon.",plumbing
+"Please help, the sewer line cannot be shut off. Please send someone soon.",plumbing
+the drain is overflowing. Please send someone soon.,plumbing
+"Hi team, the breaker trips every time I turn on the kettle. Can someone take a look?",general
+Urgent: the light switch keeps tripping. Please send someone soon.,general
+the hot water supply keeps dripping,plumbing
+"Hi team, the flush tank will not flush. I am home after 5pm.",plumbing
+"Good morning, the power supply keeps tripping. This is the second time this month.",general
+"Good morning, the hot water supply is blocked. Please send someone soon.",plumbing
+Just reporting that the air conditioner has a broken door. This is the second time this month.,appliance
+the cooker vibrates badly. Thank you.,appliance
+Urgent: the hot water supply is spraying water. I am home after 5pm.,plumbing
+"Hi team, the ceiling light is dead after the storm. Thank you.",general
+Urgent: the dryer is not spinning,appliance
+Just reporting that the dishwasher leaves everything dirty. Can someone take a look?,appliance
+"Good morning, the freezer stopped freezing. This is the second time this month.",appliance
+Urgent: the balcony railing will not close. It started yesterday.,general
+the window will not close. Can someone take a look?,general
+"Please help, the freezer is broken",appliance
+"Hi team, I got a small shock from the wall switch. It started yesterday.",general
+"Good morning, the kitchen cabinet shelf has collapsed. Thank you.",general
+"Good morning, the electrical panel is sparking",general
+"Please help, the basin is cracked and leaks on the floor. Please send someone soon.",plumbing
+"Hi team, the air conditioner is making a grinding sound. I am home after 5pm.",appliance
+"Good morning, the water pipe keeps dripping. It started yesterday.",plumbing
+Just reporting that the wiring gave me a shock. Thank you.,general
+the microwave stopped working. It started yesterday.,appliance
+Urgent: the circuit breaker is smoking,general
+Just reporting that the toilet is overflowing. This is the second time this month.,plumbing
+"Good morning, the wall paint is peeling",general
+the neighbours upstairs are noisy and the floor creaks. It started yesterday.,general
+"Good morning, the washing machine does not heat. Please send someone soon.",appliance
+"Hi team, the curtain rail is peeling. I am home after 5pm.",general
+the floor tile is covered in mould. Thank you.,general
+"Hello, the microwave does not heat. Please send someone soon.",appliance
+Just reporting that the cooker hood will not start. I am home after 5pm.,appliance
+"Please help, the lights keeps tripping. It started yesterday.",general
+"Hi team, the basin is cracked and leaks on the floor. Can someone take a look?",plumbing
+the lights smells like burning. Can someone take a look?,general
+Just reporting that the cooker hood shows an error code. Please send someone soon.,appliance
+Just reporting that the ceiling plaster is damaged. Can someone take a look?,general
+"Hello, the light switch has exposed live wires",general
+"Please help, the ceiling light buzzes and then goes dark. I am home after 5pm.",general
+"Hello, the hob makes a loud noise. Can someone take a look?",appliance
+"Hello, the carpet in the corridor is torn. Please send someone soon.",general
+Just reporting that power keeps cutting out in the living room,general
+"Good morning, the front door is jammed. It started yesterday.",general
+"Please help, the window is peeling. Please send someone soon.",general
+"Hi team, the dryer will not start",appliance
+the plug point cuts out at random. It started yesterday.,general
+the waste pipe is leaking,plumbing
+Just reporting that the power went out in the kitchen only. Can someone take a look?,general
+"Hi team, the door handle is jammed. Thank you.",general
+"Please help, the wall paint will not close. Can someone take a look?",general
+"Hello, the lights dim whenever another switch is used. I am home after 5pm.",general
+"Hi team, the dryer has a broken door. Thank you.",appliance
+"Hello, the main switch keeps tripping. I am home after 5pm.",general
+"Good morning, the flush tank will not drain",plumbing
+Just reporting that the fuse box went off with a pop. This is the second time this month.,general
+"Hi team, the shower head leaks even when turned off. I am home after 5pm.",plumbing
+"Please help, the bathtub is backing up. I am home after 5pm.",plumbing
+Just reporting that the water pipe has burst. It started yesterday.,plumbing
+"Hi team, the lights gave me a shock. It started yesterday.",general
+"Hello, the door handle is cracked. Please send someone soon.",general
+"Please help, the gate is cracked. This is the second time this month.",general
+Just reporting that the basin only runs cold. This is the second time this month.,plumbing
+"Good morning, the carpet in the corridor is torn. Thank you.",general
+"Good morning, brown water is coming from the taps. Thank you.",plumbing
+"Hello, the drain will not drain. This is the second time this month.",plumbing
+"Good morning, the socket behind the sofa is sparking when I plug anything in. This is the second time this month.",general
+Urgent: the water pipe smells of sewage. It started yesterday.,plumbing
+"Good morning, the circuit breaker will not reset. It started yesterday.",general
+Urgent: the light switch feels warm and makes a humming sound. This is the second time this month.,general
+"Hello, water is leaking under the bathroom sink. Thank you.",plumbing
+Just reporting that there is mould on the bedroom wall. Please send someone soon.,general
+"Please help, the washing machine shakes and bangs during the spin. Thank you.",appliance
+Just reporting that the drain is overflowing. Thank you.,plumbing
+the lights is buzzing. This is the second time this month.,general
+"Hello, the ceiling fan switch gives a tingle when touched. Can someone take a look?",general
+"Hello, the freezer is broken. I am home after 5pm.",appliance
+Just reporting that the breaker trips every time I turn on the kettle. I am home after 5pm.,general
+Urgent: the toilet bowl is overflowing onto the floor,plumbing
+Just reporting that the balcony railing is loose. Thank you.,general
+"Hi team, the voltage seems to jump and bulbs keep blowing. Thank you.",general
+"Hello, the kitchen tap will not stop dripping. Thank you.",plumbing
+Just reporting that the basin is spraying water,plumbing
+"Hi team, the dishwasher stops mid cycle. It started yesterday.",appliance
+the fuse box is making a crackling noise. This is the second time this month.,general
+"Please help, the door handle is worn out. Can someone take a look?",general
+"Please help, the fuse box is flickering. I am home after 5pm.",general
+Just reporting that the washing machine drum does not turn. Thank you.,appliance
+the refrigerator is not cooling. Please send someone soon.,appliance
+Just reporting that the voltage seems to jump and bulbs keep blowing. This is the second time this month.,general
+"Hi team, the stove is not cooling. Can someone take a look?",appliance
+the balcony railing is loose. It started yesterday.,general
+"Hi team, the refrigerator runs all the time. It started yesterday.",appliance
+"Good morning, the lamp holder is smoking",general
+Just reporting that the cooker hood has a broken door. It started yesterday.,appliance
+"Good morning, electric shock from the metal cover of the switch. It started yesterday.",electrical
+"Hi team, the gate will not open. Can someone take a look?",general
+"Hi team, the bidet hose has split and is spraying water. Please send someone soon.",plumbing
+Urgent: the stair handrail is covered in mould,general
+the electrical panel is sparking. Can someone take a look?,electrical
+"Hi team, the hot water supply is spraying water. Please send someone soon.",plumbing
+"Please help, the microwave plate does not spin. Thank you.",appliance
+"Please help, the freezer has a broken door. Please send someone soon.",appliance
+Urgent: the bathroom tap handle came off and water sprays out,plumbing
+Urgent: the gate will not open. Thank you.,general
+Just reporting that the shower only runs cold. It started yesterday.,plumbing
+Urgent: the front door is peeling. Please send someone soon.,general
+Urgent: the wooden floor board is lifting. It started yesterday.,general
+Urgent: the flush tank is backing up. Thank you.,plumbing
+"Please help, the fridge light works but it is warm inside. Thank you.",appliance
+"Hello, the power supply cuts out at random. Can someone take a look?",electrical
+the cooker hood is not cooling. Please send someone soon.,appliance
+Urgent: the ceiling light has no power. This is the second time this month.,general
+"Please help, the balcony railing is loose. I am home after 5pm.",general
+"Good morning, the balcony railing is peeling",general
+"Good morning, the hob has a broken door. This is the second time this month.",appliance
+"Good morning, the refrigerator runs all the time. I am home after 5pm.",appliance
+"Please help, the wiring is buzzing. Thank you.",general
+Just reporting that the toilet bowl is overflowing onto the floor. Can someone take a look?,plumbing
+the carpet has a hole in it. It started yesterday.,general
+"Please help, the lights is buzzing. I am home after 5pm.",general
+Just reporting that the carpet will not close. I am home after 5pm.,general
+the main switch is sparking. Please send someone soon.,general
+Urgent: the fridge makes a loud noise. Please send someone soon.,appliance
+Just reporting that the cupboard is jammed. Please send someone soon.,general
+the plug point keeps tripping. Please send someone soon.,general
+"Please help, the lights is smoking",general
+"Please help, the window is wobbly. It started yesterday.",general
+"Good morning, the wall paint has a hole in it. This is the second time this month.",general
+Just reporting that the power outlet is smoking. Please send someone soon.,general
+Just reporting that the dishwasher is broken. I am home after 5pm.,appliance
+Just reporting that the flush button is stuck. I am home after 5pm.,plumbing
+Just reporting that the washing machine stopped working. Thank you.,appliance
+"Good morning, the hob takes too long. Please send someone soon.",appliance
+"Good morning, the pipe under the kitchen sink has burst. I am home after 5pm.",plumbing
+"Hello, the carpet came off. Can someone take a look?",general
+the faucet has low pressure. It started yesterday.,plumbing
+"Please help, the fuse box is making a crackling noise. Thank you.",general
+Just reporting that the power supply smells like burning. This is the second time this month.,general
+"Hi team, the waste pipe has burst. I am home after 5pm.",plumbing
+"Hello, the plug point smells like burning. It started yesterday.",general
+Just reporting that the waste pipe is flooding the floor. Thank you.,plumbing
+Urgent: the power supply keeps tripping. Thank you.,general
+"Please help, the shower only runs cold. Please send someone soon.",plumbing
+Just reporting that the pipe joint behind the toilet is leaking. Please send someone soon.,plumbing
+"Good morning, the cooker is not cooling",appliance
+"Hello, the carpet is covered in mould. Thank you.",general
+"Hello, the main entrance door closer is broken. It started yesterday.",general
+"Hello, the faucet has burst. It started yesterday.",plumbing
+Just reporting that the fridge makes a loud rattling noise,appliance
+"Hi team, the drain is backing up. Can someone take a look?",plumbing
+Urgent: the circuit breaker is hot and discoloured. It started yesterday.,general
+"Please help, the lift is very slow and stops at every floor. Thank you.",general
+"Hi team, the dryer runs all the time. Please send someone soon.",appliance
+"Hello, the cooker does not heat. It started yesterday.",appliance
+the wardrobe is cracked. Thank you.,general
+"Please help, the wall socket smells like burning. I am home after 5pm.",general
+"Hello, the power outlet turned black. I am home after 5pm.",general
+"Hello, the microwave turns on but does not heat food. Please send someone soon.",appliance
+"Please help, the bedroom window does not close",general
+"Good morning, rubbish has not been collected from the bin room. I am home after 5pm.",general
+Just reporting that the freezer stopped freezing,appliance
+"Hi team, the light fitting smells like burning. Can someone take a look?",general
+"Hi team, the fridge has a broken door. Please send someone soon.",appliance
+"Hello, the main switch keeps tripping at night. Thank you.",general
+Urgent: the washing machine stopped working. I am home after 5pm.,appliance
+Urgent: the bathroom sink has burst. It started yesterday.,plumbing
+"Please help, the kitchen tap is backing up. Can someone take a look?",plumbing
+"Hello, the door handle has a hole in it. This is the second time this month.",general
+"Hello, the refrigerator is not cooling. This is the second time this month.",appliance
+"Hi team, the waste pipe is blocked",plumbing
+"Hi team, the hob stops mid cycle. This is the second time this month.",appliance
+"Please help, the door lock is loose. Can someone take a look?",general
+Just reporting that there is no hot water in the shower. Can someone take a look?,plumbing
+"Good morning, the power supply turned black. Thank you.",general
+the drawer in the kitchen unit is stuck,general
+"Hi team, the oven temperature is wrong and burns every meal. It started yesterday.",appliance
+"Please help, the AC unit is not spinning. Please send someone soon.",appliance
+"Good morning, the faucet cannot be shut off. Thank you.",plumbing
+Just reporting that the plug point is flickering. It started yesterday.,general
+"Hello, the floor tile is covered in mould. I am home after 5pm.",general
+"Good morning, there is a burning smell coming from the light switch. Please send someone soon.",electrical
+"Good morning, the balcony light has a short circuit after the rain. Please send someone soon.",general
+"Please help, the main switch keeps tripping. Can someone take a look?",general
+Urgent: the drawer in the kitchen unit is stuck. It started yesterday.,general
+the wardrobe is covered in mould. Please send someone soon.,general
+"Hi team, the circuit breaker is flickering. Can someone take a look?",electrical
+"Good morning, the bathroom door does not lock. Please send someone soon.",general
+Urgent: no electricity in the second bedroom since morning. It started yesterday.,general
+Urgent: the parking space line paint has worn away,general
+"Good morning, the ceiling plaster is wobbly. I am home after 5pm.",general
+"Hello, the lamp holder went off with a pop. Please send someone soon.",general
+"Please help, the sewer line keeps dripping. Can someone take a look?",plumbing
+Just reporting that the wall paint is worn out. It started yesterday.,general
+Urgent: the cistern is overflowing. Can someone take a look?,plumbing
+Just reporting that the front door lock is stiff and hard to turn. I am home after 5pm.,general
+"Please help, the lights gave me a shock. Can someone take a look?",electrical
+"Good morning, the wall outlet cracked and I can see live wires. I am home after 5pm.",electrical
+the dishwasher does not start a programme. Can someone take a look?,appliance
+Urgent: the door handle is jammed. Please send someone soon.,general
+"Please help, the oven door hinge is broken",appliance
+"Hello, the ceiling light is buzzing",electrical
+Urgent: the kitchen tap keeps dripping. Please send someone soon.,plumbing
+"Hello, the bathtub is flooding the floor. Please send someone soon.",plumbing
+"Hello, the floor tile will not close. Can someone take a look?",general
+Just reporting that the power outlet has no power. It started yesterday.,general
+Just reporting that the curtain rail is worn out. Can someone take a look?,general
+"Hi team, there is no hot water in the shower. This is the second time this month.",plumbing
+"Please help, the door handle is loose. I am home after 5pm.",general
+Just reporting that the wiring is buzzing. Can someone take a look?,general
+"Good morning, the wiring smells like burning",electrical
+Urgent: the freezer stopped working. I am home after 5pm.,appliance
+"Hi team, the gate will not close. Please send someone soon.",general
+"Hi team, there are ants all over the kitchen counter",general
+"Hi team, the stove vibrates badly. Thank you.",appliance
+Just reporting that the dishwasher vibrates badly. Please send someone soon.,appliance
+"Good morning, the fridge door seal is torn. It started yesterday.",appliance
+Just reporting that the power supply is flickering. Please send someone soon.,general
+"Good morning, wires are hanging out of the light fitting in the hallway. Can someone take a look?",general
+"Hi team, the plug point cuts out at random",electrical
+the bedroom door scrapes along the floor. Can someone take a look?,general
+Urgent: the cooker vibrates badly,appliance
+Urgent: the faucet is spraying water,plumbing
+"Hello, the circuit breaker keeps tripping. I am home after 5pm.",electrical
+Urgent: the window is wobbly,general
+"Hi team, the doorbell wiring is exposed and buzzing",general
+"Please help, the dishwasher door will not close. It started yesterday.",appliance
+"Hi team, the curtain rail is jammed. Please send someone soon.",general
+"Please help, the hot water supply keeps dripping. This is the second time this month.",plumbing
+"Please help, the light switch is sparking. This is the second time this month.",general
+Urgent: the bathtub only runs cold. It started yesterday.,plumbing
+"Good morning, the bathtub is backing up. Please send someone soon.",plumbing
+Urgent: the washing machine is not cooling. I am home after 5pm.,appliance
+the dryer will not start. This is the second time this month.,appliance
+there is a burning smell coming from the light switch,general
+Urgent: the door handle has a hole in it. Please send someone soon.,general
+Just reporting that the floor of the shower floods every morning. It started yesterday.,plumbing
+"Hello, the cooker does not turn on. It started yesterday.",appliance
+"Good morning, the bathtub is blocked. Thank you.",plumbing
+"Hi team, the basin cannot be shut off. It started yesterday.",plumbing
+the fridge stops mid cycle. Please send someone soon.,appliance
+"Hi team, the wall paint is cracked. Can someone take a look?",general
+"Please help, the circuit breaker keeps tripping. Please send someone soon.",general
+"Good morning, the shower is backing up. It started yesterday.",plumbing
+"Hi team, the oven is broken. I am home after 5pm.",appliance
+Just reporting that the tumble dryer shows an error code. Please send someone soon.,appliance
+"Please help, the cistern keeps dripping. This is the second time this month.",plumbing
+"Good morning, the fuse box has exposed live wires. Please send someone soon.",general
+"Hello, I saw mice near the store room. Can someone take a look?",general
+Just reporting that the water pipe keeps dripping. Please send someone soon.,plumbing
+the ceiling light keeps tripping. Can someone take a look?,general
+"Please help, the wardrobe is damaged. This is the second time this month.",general
+"Hi team, the cooker makes a loud noise. Can someone take a look?",appliance
+"Hello, the stop valve is jammed and I cannot turn off the water",plumbing
+the light switch is sparking. Thank you.,electrical
+Urgent: the circuit breaker cuts out at random. This is the second time this month.,general
+Urgent: the hob has a broken door. Thank you.,appliance
+the air conditioner will not start. It started yesterday.,appliance
+the lights has no power,general
+the light fitting has exposed live wires. It started yesterday.,general
+no electricity in the second bedroom since morning. Please send someone soon.,general
+Urgent: the waste pipe is spraying water. This is the second time this month.,plumbing
+"Hello, the plug outlet near the desk is hot to touch. Thank you.",general
+"Hello, the wiring is dead after the storm. I am home after 5pm.",general
+"Please help, the balcony railing is peeling. Can someone take a look?",general
+the cooker does not turn on. Can someone take a look?,appliance
+"Please help, the power supply is flickering",general
+"Please help, the cooker hood fan is not working. Can someone take a look?",appliance
+"Good morning, the water tank overflow is running down the wall. I am home after 5pm.",plumbing
+Urgent: the basin cannot be shut off. I am home after 5pm.,plumbing
+Just reporting that the wall socket smells like burning. This is the second time this month.,electrical
+"Hi team, the door lock is damaged. Thank you.",general
+Urgent: the hob stops mid cycle. Please send someone soon.,appliance
+"Good morning, water is seeping from the pipe in the wall. It started yesterday.",plumbing
+"Hi team, the ceiling plaster is loose",general
+"Hi team, the waste pipe is spraying water. Please send someone soon.",plumbing
+Urgent: the electrical panel went off with a pop. This is the second time this month.,general
+Just reporting that the door handle is cracked. I am home after 5pm.,general
+"Hi team, the front gate does not close by itself. This is the second time this month.",general
+"Good morning, the wardrobe door fell off its hinge. This is the second time this month.",general
+"Good morning, the freezer shows an error code. Thank you.",appliance
+"Please help, the circuit breaker is hot and discoloured. Please send someone soon.",general
+Urgent: the wiring is smoking,general
+"Hello, the flush tank has burst. I am home after 5pm.",plumbing
+the stove runs all the time. Thank you.,appliance
+"Hello, the fuse box is sparking. Thank you.",general
+"Good morning, the light switch is hot and discoloured. Please send someone soon.",general
+the air conditioner is not spinning. Can someone take a look?,appliance
+"Good morning, the sewer line will not flush. I am home after 5pm.",plumbing
+Urgent: the wardrobe is cracked,general
+"Hello, the shower is blocked. Please send someone soon.",plumbing
+the main switch has exposed live wires. Thank you.,electrical
+"Good morning, the intercom panel cover is missing a screw. Please send someone soon.",general
+Just reporting that the dishwasher has a broken door. It started yesterday.,appliance
+Just reporting that the air conditioner vibrates badly. I am home after 5pm.,appliance
+"Please help, the shower drain is blocked and water is backing up. It started yesterday.",plumbing
+"Please help, the microwave does not heat. Can someone take a look?",appliance
+the front gate does not close by itself. Thank you.,general
+Just reporting that the power supply turned black. Please send someone soon.,general
+"Hi team, the bathtub does not drain. Thank you.",plumbing
+"Good morning, the stair handrail is peeling. It started yesterday.",general
+"Please help, the intercom panel cover is missing a screw. It started yesterday.",general
+"Good morning, the electrical panel smells like burning. Thank you.",general
+"Good morning, the washing machine makes a loud noise. I am home after 5pm.",appliance
+"Hi team, the wall paint is damaged. It started yesterday.",general
+the door handle is loose. It started yesterday.,general
+Just reporting that the balcony railing needs replacing. Thank you.,general
+"Good morning, the cupboard is loose. I am home after 5pm.",general
+"Please help, the AC unit does not heat. I am home after 5pm.",appliance
+Just reporting that the waste pipe is blocked. Please send someone soon.,plumbing
+one burner on the stove does not ignite. Can someone take a look?,appliance
+"Please help, the lamp holder gave me a shock. This is the second time this month.",general
+Urgent: the light switch turned black. I am home after 5pm.,general
+"Hi team, the carpet is covered in mould. Please send someone soon.",general
+"Good morning, the lamp holder gave me a shock. I am home after 5pm.",general
+the power outlet smells like burning. Please send someone soon.,general
+"Hello, the lamp holder cuts out at random. Can someone take a look?",general
+"Please help, the electrical panel cuts out at random. Thank you.",general
+"Hi team, the lights smells like burning. I am home after 5pm.",general
+"Hi team, half of the sockets in the living room have no power. It started yesterday.",electrical
+"Hi team, the light switch keeps tripping. This is the second time this month.",general
+"Please help, the cooker hood makes a loud noise",appliance
+the water pipe is spraying water. Can someone take a look?,plumbing
+"Please help, the carpet is wobbly. It started yesterday.",general
+Urgent: the floor tile will not open. I am home after 5pm.,general
+"Please help, the cooker hood is not cooling. It started yesterday.",appliance
+"Hi team, the fridge light works but it is warm inside. Can someone take a look?",appliance
+"Please help, the freezer does not turn on. It started yesterday.",appliance
+"Good morning, the kettle supplied with the flat stopped working. Please send someone soon.",appliance
+Just reporting that the door lock is damaged. It started yesterday.,general
+Urgent: the cistern is blocked. This is the second time this month.,plumbing
+"Please help, the hot water supply smells of sewage. It started yesterday.",plumbing
+"Hello, the cooker hood does not heat",appliance
+the cupboard has a hole in it. Thank you.,general
+"Please help, the sink is clogged and smells bad. I am home after 5pm.",plumbing
+Urgent: the hot water supply is backing up. This is the second time this month.,plumbing
+"Hello, the air conditioner blows warm air",appliance
+the microwave shows an error code,appliance
+"Please help, the hob does not turn on. Please send someone soon.",appliance
+"Good morning, the stair handrail is damaged. I am home after 5pm.",general
+the stove is not cooling. Thank you.,appliance
+Urgent: the extractor fan above the cooker is very loud. Please send someone soon.,appliance
+"Good morning, the dryer runs but clothes stay wet. It started yesterday.",appliance
+Just reporting that the washing machine shows an error code. Thank you.,appliance
+Just reporting that the fridge door seal is torn. Please send someone soon.,appliance
+"Please help, I got a small shock from the wall switch",general
+"Hi team, the toilet has low pressure. It started yesterday.",plumbing
+Just reporting that the air conditioner will not start. Please send someone soon.,appliance
+"Hi team, the basin has low pressure. I am home after 5pm.",plumbing
+paint is peeling off the living room wall,general
+"Hello, the air conditioner is making a grinding sound",appliance
+Just reporting that the lamp holder has no power. Please send someone soon.,general
+"Hello, the air conditioner takes too long",appliance
+"Please help, the wall paint has a hole in it",general
+"Hello, the light fitting is flickering. Please send someone soon.",electrical
+"Please help, the main switch is sparking. Can someone take a look?",general
+Urgent: half of the sockets in the living room have no power. Can someone take a look?,general
+Urgent: the stair handrail is damaged,general
+"Hi team, the wooden floor board is lifting. Thank you.",general
+the kitchen tap will not flush. Can someone take a look?,plumbing
+"Please help, the basin only runs cold. I am home after 5pm.",plumbing
+Urgent: the oven makes a loud noise. I am home after 5pm.,appliance
+Just reporting that the sewage smell from the drain is terrible. This is the second time this month.,plumbing
+"Hello, the flush tank keeps dripping. This is the second time this month.",plumbing
+"Hi team, the front door came off. Can someone take a look?",general
+Just reporting that the dishwasher stops mid cycle. I am home after 5pm.,appliance
+"Good morning, the bathroom sink smells of sewage. It started yesterday.",plumbing
+"Hello, the gate is worn out",general
+the cistern will not drain. Can someone take a look?,plumbing
+Just reporting that the toilet cannot be shut off. I am home after 5pm.,plumbing
+"Please help, the window came off. Thank you.",general
+"Hello, the oven does not turn on. Can someone take a look?",appliance
+the kettle supplied with the flat stopped working. Thank you.,appliance
+"Good morning, the window glass has a crack. This is the second time this month.",general
+"Please help, the electrical panel smells like burning. This is the second time this month.",general
+Urgent: the wall socket has exposed live wires. I am home after 5pm.,general
+"Hi team, the window is jammed. Please send someone soon.",general
+"Hello, the dishwasher is broken. Thank you.",appliance
+"Hi team, the lift is very slow and stops at every floor. I am home after 5pm.",general
+Urgent: the toilet does not flush properly. This is the second time this month.,plumbing
+"Please help, the flush button is stuck. Can someone take a look?",plumbing
+Just reporting that the door handle is worn out. Thank you.,general
+"Please help, the waste pipe has burst. Please send someone soon.",plumbing
+I lost my mailbox key and need a new one. It started yesterday.,general
+"Please help, the front door is worn out. It started yesterday.",general
+Just reporting that the wall socket has exposed live wires. Thank you.,electrical
+"Hi team, the gate is damaged. I am home after 5pm.",general
+"Good morning, the door lock is jammed. Thank you.",general
+"Please help, the floor tile has a hole in it. Thank you.",general
+the dryer stops mid cycle. Please send someone soon.,appliance
+"Please help, the air conditioner blows warm air. It started yesterday.",appliance
+Just reporting that the kitchen drain gurgles and empties slowly. Thank you.,plumbing
+"Please help, the stair handrail will not open. It started yesterday.",general
+"Good morning, the ceiling plaster is infested with insects. Thank you.",general
+"Hello, the power outlet has no power. Can someone take a look?",general
+"Hi team, the hot water supply is blocked. This is the second time this month.",plumbing
+"Please help, the freezer is covered in thick ice. Please send someone soon.",appliance
+Just reporting that the hob is broken. This is the second time this month.,appliance
+Urgent: the light fitting is hot and discoloured. This is the second time this month.,general
+"Hi team, the bathtub will not drain. It started yesterday.",plumbing
+"Hi team, there are cockroaches in the store cupboard. This is the second time this month.",general
+Urgent: the dishwasher does not start a programme. Please send someone soon.,appliance
+the sockets in the study stopped working after a loud pop. Thank you.,general
+Just reporting that the wall socket is sparking. Can someone take a look?,general
+Urgent: the wall socket is smoking. It started yesterday.,general
+Urgent: the toilet is spraying water. Thank you.,plumbing
+Urgent: the carpet is wobbly. This is the second time this month.,general
+"Good morning, the toilet is overflowing. It started yesterday.",plumbing
+the faucet has burst. This is the second time this month.,plumbing
+the ceiling light smells like burning. Can someone take a look?,general
+Urgent: the dishwasher stopped working. Please send someone soon.,appliance
+Urgent: the washing machine shakes and bangs during the spin. I am home after 5pm.,appliance
+Urgent: the dryer runs all the time. This is the second time this month.,appliance
+the microwave plate does not spin. I am home after 5pm.,appliance
+"Please help, the power supply smells like burning. I am home after 5pm.",general
+the wall paint is peeling. I am home after 5pm.,general
+"Hi team, the refrigerator is broken. This is the second time this month.",appliance
+"Please help, hot tap runs cold after a minute. It started yesterday.",plumbing
+"Hello, the main switch cuts out at random. Please send someone soon.",general
+"Hi team, the fridge shows an error code. This is the second time this month.",appliance
+Urgent: water is seeping from the pipe in the wall. This is the second time this month.,plumbing
+Just reporting that the curtain rail will not close. Thank you.,general
+"Please help, the microwave shows an error code. I am home after 5pm.",appliance
+Just reporting that the stove runs all the time. It started yesterday.,appliance
+"Please help, the main switch keeps tripping at night. This is the second time this month.",electrical
+"Hello, the cooker hood fan is not working",appliance
+"Hello, the door lock is loose. Please send someone soon.",general
+Urgent: the hot water supply smells of sewage. This is the second time this month.,plumbing
+"Hi team, the main switch smells like burning. Please send someone soon.",general
+the wardrobe door fell off its hinge. Thank you.,general
+Urgent: the ceiling light is buzzing. It started yesterday.,general
+"Hi team, the washing machine drum does not turn. I am home after 5pm.",appliance
+the balcony railing is covered in mould. I am home after 5pm.,general
+"Good morning, the gate needs replacing. Can someone take a look?",general
+"Please help, the extension point in the wall is loose and sparking",general
+the stair handrail is infested with insects. I am home after 5pm.,general
+Urgent: the bedroom lights keep flickering on and off. This is the second time this month.,electrical
+"Hi team, the stop valve is jammed and I cannot turn off the water. Thank you.",plumbing
+"Please help, paint is peeling off the living room wall. I am home after 5pm.",general
+Just reporting that the toilet keeps running all night. It started yesterday.,plumbing
+"Good morning, the drain is flooding the floor. This is the second time this month.",plumbing
+"Hello, the shower has low pressure. It started yesterday.",plumbing
+"Please help, the faucet is spraying water. Thank you.",plumbing
+the sewer line is blocked. Please send someone soon.,plumbing
+Urgent: the bathroom sink is flooding the floor. It started yesterday.,plumbing
+the fridge vibrates badly. It started yesterday.,appliance
+Urgent: the fridge shows an error code. Can someone take a look?,appliance
+"Hi team, the outlet has scorch marks around it. I am home after 5pm.",general
+Urgent: the outlet has scorch marks around it. This is the second time this month.,general
+"Good morning, the main switch has exposed live wires. Can someone take a look?",general
+"Good morning, the wardrobe is peeling. This is the second time this month.",general
+"Hi team, the circuit breaker is smoking. Thank you.",general
+"Hi team, the fuse box has exposed live wires. This is the second time this month.",general
+"Hello, the oven makes a loud noise",appliance
+"Hello, the shower drain is blocked and water is backing up. I am home after 5pm.",plumbing
+"Good morning, the water heater pipe is leaking onto the floor. It started yesterday.",plumbing
+"Hi team, the dryer stops mid cycle. Thank you.",appliance
+"Good morning, the carpet is loose. I am home after 5pm.",general
+"Good morning, the gate is worn out. It started yesterday.",general
+"Hello, the ceiling light buzzes and then goes dark. Thank you.",general
+"Hello, the fridge runs all the time. Please send someone soon.",appliance
+Urgent: rubbish has not been collected from the bin room. This is the second time this month.,general
+"Hi team, the washing machine shows an error code. Can someone take a look?",appliance
+"Good morning, the front door is peeling. This is the second time this month.",general
+Urgent: the pipe under the kitchen sink has burst,plumbing
+"Please help, there is a damp patch growing where the pipes run. I am home after 5pm.",plumbing
+"Good morning, the front door needs replacing. Thank you.",general
+Just reporting that the dryer takes three hours for one load. Can someone take a look?,appliance
+"Good morning, the fridge runs all the time. Can someone take a look?",appliance
+the power supply is buzzing. It started yesterday.,general
+Just reporting that the freezer has a broken door. This is the second time this month.,appliance
+the kitchen cabinet shelf has collapsed. I am home after 5pm.,general
+"Hi team, a tile in the hallway is cracked. Can someone take a look?",general
+Just reporting that the drain in the balcony is blocked and flooding. It started yesterday.,plumbing
+"Good morning, the faucet is blocked. It started yesterday.",plumbing
+the hot water supply is flooding the floor. Can someone take a look?,plumbing
+"Hello, the stove vibrates badly. This is the second time this month.",appliance
+"Hello, the light switch feels warm and makes a humming sound",general
+the light switch is hot and discoloured. This is the second time this month.,general
+"Please help, the wiring smells like burning. Thank you.",general
+brown water is coming from the taps. This is the second time this month.,plumbing
+"Hello, the freezer does not turn on. Please send someone soon.",appliance
+"Hi team, the curtain rail is covered in mould",general
+the cooker makes a loud noise. I am home after 5pm.,appliance
+Just reporting that the air conditioner is not spinning. This is the second time this month.,appliance
+"Good morning, the wardrobe is damaged. I am home after 5pm.",general
+the refrigerator shows an error code. I am home after 5pm.,appliance
+the circuit breaker cuts out at random. It started yesterday.,general
+"Hi team, the front door is wobbly. Thank you.",general
+"Please help, the AC unit makes a loud noise. I am home after 5pm.",appliance
+"Please help, the ceiling light gave me a shock. I am home after 5pm.",general
+Urgent: the waste pipe will not flush. Thank you.,plumbing
+"Good morning, the wall paint is worn out. Can someone take a look?",general
+Just reporting that the ceiling plaster is infested with insects. I am home after 5pm.,general
+the toilet is flooding the floor. It started yesterday.,plumbing
+Just reporting that the wardrobe is peeling. Please send someone soon.,general
+"Please help, the water pipe has burst. Please send someone soon.",plumbing
+"Hello, the lamp holder is smoking. This is the second time this month.",general
+"Good morning, the window came off. I am home after 5pm.",general
+"Hello, the hob knobs are broken and the stove cannot be used. Thank you.",appliance
+"Please help, the faucet smells of sewage. Please send someone soon.",plumbing
+"Hello, the bedroom door scrapes along the floor. This is the second time this month.",general
+"Good morning, the stove stopped working. Thank you.",appliance
+the wall socket is smoking. This is the second time this month.,general
+Just reporting that the power outlet cuts out at random,general
+Urgent: the microwave turns on but does not heat food. This is the second time this month.,appliance
+"Please help, the bathroom sink is flooding the floor. This is the second time this month.",plumbing
+"Good morning, there are ants all over the kitchen counter. I am home after 5pm.",general
+Urgent: the shower head leaks even when turned off. Thank you.,plumbing
+the hob knobs are broken and the stove cannot be used. I am home after 5pm.,appliance
+Just reporting that the bathroom sink is overflowing,plumbing
+Just reporting that the kitchen tap will not drain,plumbing
+the ceiling plaster is loose. Thank you.,general
+Urgent: a tile in the hallway is cracked. Thank you.,general
+the cupboard is infested with insects. This is the second time this month.,general
+"Please help, the lamp holder cuts out at random",general
+"Please help, the pipe joint behind the toilet is leaking. Thank you.",plumbing
+"Please help, the balcony light has a short circuit after the rain. I am home after 5pm.",electrical
+"Good morning, the ceiling plaster is damaged. This is the second time this month.",general
+Urgent: smoke came out of the socket next to the bed. Can someone take a look?,general
+the door lock needs replacing. Please send someone soon.,general
+"Please help, the drain is flooding the floor. Thank you.",plumbing
+Urgent: the light fitting is buzzing. It started yesterday.,electrical
+Urgent: the AC unit takes too long. This is the second time this month.,appliance
+Just reporting that the light fitting is hot and discoloured. It started yesterday.,general
+Urgent: the air conditioner takes too long. I am home after 5pm.,appliance
+"Good morning, the plug point keeps tripping. It started yesterday.",general
+"Good morning, the washing machine will not start. Can someone take a look?",appliance
+Urgent: the bathroom sink has low pressure. It started yesterday.,plumbing
+Just reporting that the freezer stopped working. This is the second time this month.,appliance
+the curtain rail came down from the wall. This is the second time this month.,general
+"Please help, the wall paint is damaged. I am home after 5pm.",general
+"Please help, the power supply cuts out at random. It started yesterday.",general
+"Please help, the bathroom tap handle came off and water sprays out. It started yesterday.",plumbing
+Urgent: the bathroom door does not lock,general
+"Hello, the kitchen tap is flooding the floor. Please send someone soon.",plumbing
+Urgent: the mosquito net on the window is ripped. Can someone take a look?,general
+Urgent: the water pipe will not flush. Thank you.,plumbing
+"Good morning, water is leaking under the bathroom sink. Can someone take a look?",plumbing
+the shower is overflowing. This is the second time this month.,plumbing
+"Please help, the electrical panel is hot and discoloured. I am home after 5pm.",general
+"Please help, the light fitting is flickering. I am home after 5pm.",general
+"Hello, the bathroom sink has low pressure",plumbing
+Just reporting that the electrical panel turned black. This is the second time this month.,general
+Urgent: the cooker hood makes a loud noise. Thank you.,appliance
+Urgent: the wall plaster is crumbling near the entrance. Thank you.,general
+"Hi team, power keeps cutting out in the living room. Thank you.",general
+Urgent: the ceiling plaster needs replacing. This is the second time this month.,general
+"Good morning, the flush tank will not flush. It started yesterday.",plumbing
+Just reporting that the microwave makes a loud noise,appliance
+the window is peeling,general
+"Hi team, the microwave makes a loud noise. I am home after 5pm.",appliance
+Just reporting that the fuse box is flickering. Can someone take a look?,general
+"Good morning, the water pipe is overflowing",plumbing
+"Please help, the refrigerator takes too long. It started yesterday.",appliance
+"Please help, the fridge makes a loud rattling noise. This is the second time this month.",appliance
+the AC unit takes too long. I am home after 5pm.,appliance
+"Please help, the freezer shows an error code. I am home after 5pm.",appliance
+Urgent: the shower is backing up. Can someone take a look?,plumbing
+"Good morning, the fuse box has no power. It started yesterday.",general
+"Hello, the wall paint is cracked. Thank you.",general
+the wardrobe is wobbly. Thank you.,general
+"Good morning, the waste pipe is flooding the floor",plumbing
+Urgent: the faucet cannot be shut off. Please send someone soon.,plumbing
+Urgent: the cupboard is loose. This is the second time this month.,general
+the window needs replacing. This is the second time this month.,general
+Just reporting that the carpet came off. Thank you.,general
+"Please help, the toilet is leaking. I am home after 5pm.",plumbing
+"Hello, the wall socket is buzzing",general
+"Good morning, the plug point is sparking. I am home after 5pm.",electrical
+"Good morning, the ceiling light gave me a shock. Thank you.",general
+"Hi team, the dishwasher takes too long. This is the second time this month.",appliance
+"Please help, one burner on the stove does not ignite. I am home after 5pm.",appliance
+"Hello, the cistern will not flush. Can someone take a look?",plumbing
+Urgent: the dryer makes a loud noise. Please send someone soon.,appliance
+Just reporting that the floor tile has a hole in it. This is the second time this month.,general
+Urgent: the cupboard is worn out. Can someone take a look?,general
+"Hi team, the AC unit does not heat. It started yesterday.",appliance
+the oven temperature is wrong and burns every meal. Thank you.,appliance
+"Good morning, the water pressure is very low in the bathroom. It started yesterday.",plumbing
+Urgent: the carpet will not close. Thank you.,general
+Urgent: the lamp holder is buzzing. Please send someone soon.,electrical
+"Hi team, the stair handrail will not open. Please send someone soon.",general
+the ceiling plaster is wobbly. It started yesterday.,general
+Urgent: the fridge stops mid cycle. Thank you.,appliance
+"Hi team, the cupboard is covered in mould. It started yesterday.",general
+"Hello, the light fitting gave me a shock. It started yesterday.",general
+"Hello, the electrical panel cuts out at random. Please send someone soon.",general
+Urgent: the bathroom sink will not flush. It started yesterday.,plumbing
+the kitchen tap will not drain. It started yesterday.,plumbing
+Just reporting that the oven runs all the time. It started yesterday.,appliance
+Just reporting that the oven does not turn on. This is the second time this month.,appliance
+Just reporting that the wall socket is buzzing. Please send someone soon.,general
+the water pipe will not flush. Can someone take a look?,plumbing
+Just reporting that the shower has burst. It started yesterday.,plumbing
+"Please help, the plug point is sparking. This is the second time this month.",electrical
+Urgent: the sewer line is flooding the floor. This is the second time this month.,plumbing
+"Please help, the light fitting has exposed live wires. I am home after 5pm.",general
+"Please help, the dishwasher leaves everything dirty. It started yesterday.",appliance
+Urgent: the power outlet cuts out at random. Please send someone soon.,general
+"Please help, the door lock is covered in mould. I am home after 5pm.",general
+the fuse box is buzzing. Thank you.,general
+Just reporting that the door lock needs replacing. I am home after 5pm.,general
+Urgent: the washing machine display shows an error and it is locked,appliance
+the front door is worn out. I am home after 5pm.,general
+"Hello, the stove has a broken door. Thank you.",appliance
+"Hi team, the lights keeps tripping. Please send someone soon.",general
+"Hi team, the window needs replacing. Please send someone soon.",general
+"Please help, no water is coming out of any tap. I am home after 5pm.",plumbing
+Urgent: the bathtub does not drain. This is the second time this month.,plumbing
+Urgent: the fuse box went off with a pop. Can someone take a look?,electrical
+Just reporting that the dishwasher stopped working. This is the second time this month.,appliance
+"Hi team, the floor tile will not close. Thank you.",general
+"Hello, the refrigerator has a broken door. Thank you.",appliance
+"Please help, the balcony railing is loose. Thank you.",general
+"Please help, the main switch turned black. I am home after 5pm.",general
+"Good morning, the bathroom light does not turn on even with a new bulb. I am home after 5pm.",general
+Urgent: the circuit breaker is flickering. This is the second time this month.,general
+the drain in the balcony is blocked and flooding. This is the second time this month.,plumbing
+"Hi team, the floor of the shower floods every morning. Thank you.",plumbing
+"Hello, the toilet is flooding the floor. Can someone take a look?",plumbing
+"Hello, the front door is wobbly. Can someone take a look?",general
+Just reporting that the AC unit stopped working,appliance
+the washing machine does not heat. I am home after 5pm.,appliance
+"Hello, the curtain rail is peeling",general
+"Hello, the dryer makes a loud noise",appliance
+"Hello, the power outlet is smoking. Thank you.",general
+the door handle came off in my hand. This is the second time this month.,general
+"Good morning, the cistern is blocked. Thank you.",plumbing
+Just reporting that the cistern will not drain. It started yesterday.,plumbing
+Urgent: the curtain rail is wobbly. Please send someone soon.,general
+Urgent: the electrical panel turned black. Please send someone soon.,general
+"Please help, the microwave stopped working. Can someone take a look?",appliance
+"Hello, the circuit breaker will not reset. Thank you.",general
+"Please help, the dryer has a broken door. I am home after 5pm.",appliance
+"Hi team, the hot water supply is flooding the floor",plumbing
+"Hello, the basin has low pressure. Thank you.",plumbing
+the cistern keeps dripping. Can someone take a look?,plumbing
+the hob does not turn on. I am home after 5pm.,appliance
+"Hello, the ceiling plaster has a hole in it. Thank you.",general
+"Hello, the wall socket keeps tripping. It started yesterday.",general
+Urgent: the fuse box has no power. Please send someone soon.,general
+"Hello, the wall outlet cracked and I can see live wires. It started yesterday.",general
+"Hello, the sewer line will not flush. This is the second time this month.",plumbing
+"Hello, the microwave is not cooling. I am home after 5pm.",appliance
+"Please help, the wiring is flickering. I am home after 5pm.",general
+the doorbell wiring is exposed and buzzing. I am home after 5pm.,general
+"Good morning, the electrical panel went off with a pop. Thank you.",general
+"Hi team, the curtain rail is wobbly. This is the second time this month.",general
+"Good morning, the cistern is overflowing. Thank you.",plumbing
+"Please help, the waste pipe is leaking. It started yesterday.",plumbing
+"Good morning, the cooker hood does not heat. This is the second time this month.",appliance
+the bedroom window does not close. Thank you.,general
+Just reporting that the power outlet smells like burning. Thank you.,general
+"Hi team, the ceiling fan switch gives a tingle when touched. I am home after 5pm.",electrical
+"Please help, the balcony railing needs replacing. This is the second time this month.",general
+the bidet hose has split and is spraying water. It started yesterday.,plumbing
+Just reporting that the sewer line cannot be shut off. Can someone take a look?,plumbing
+Just reporting that the wardrobe will not close. Thank you.,general
+the wardrobe will not close. It started yesterday.,general
+Just reporting that the switch in the corridor sparks when pressed. Can someone take a look?,general
+Urgent: the fridge is not cooling and food is spoiling. Can someone take a look?,appliance
+"Hello, the water pipe is spraying water. Thank you.",plumbing
+"Hi team, the sewer line is flooding the floor. It started yesterday.",plumbing
+"Hello, the door handle came off in my hand. It started yesterday.",general
+"Please help, the light fitting smells like burning. Thank you.",general
+the flush tank will not drain. Please send someone soon.,plumbing
+"Good morning, the microwave takes too long. It started yesterday.",appliance
+"Good morning, the fridge is not cooling and food is spoiling. Please send someone soon.",appliance
+"Good morning, the toilet is spraying water. I am home after 5pm.",plumbing
+"Please help, the bathroom sink smells of sewage. This is the second time this month.",plumbing
+Urgent: the AC unit is broken. Please send someone soon.,appliance
+the shower has low pressure. Please send someone soon.,plumbing
+Urgent: the gate is damaged. Thank you.,general
+Just reporting that the light switch turned black. Thank you.,electrical
+Urgent: the shower is blocked. I am home after 5pm.,plumbing
+"Good morning, the door lock is worn out. Can someone take a look?",general
+"Hi team, the oven vibrates badly. Can someone take a look?",appliance
+Urgent: the main switch cuts out at random,general
+"Hi team, the microwave takes too long. I am home after 5pm.",appliance
+Urgent: the flush tank has burst. Please send someone soon.,plumbing
+"Hi team, the power outlet is hot and discoloured. Thank you.",general
+Urgent: the flush tank keeps dripping. It started yesterday.,plumbing
+"Please help, the plug point has exposed live wires. It started yesterday.",general
+Urgent: the sewage smell from the drain is terrible. It started yesterday.,plumbing
+"Please help, the refrigerator has a broken door. Please send someone soon.",appliance
+"Please help, the wall plaster is crumbling near the entrance. Please send someone soon.",general
+"Please help, the air conditioner unit rattles all night. I am home after 5pm.",appliance
+"Hi team, I lost my mailbox key and need a new one. Thank you.",general
+"Good morning, the air conditioner unit rattles all night. This is the second time this month.",appliance
+"Good morning, the cupboard is infested with insects. It started yesterday.",general
+"Good morning, the drain keeps dripping. This is the second time this month.",plumbing
+"Please help, the ceiling plaster has a hole in it. Can someone take a look?",general
+"Hello, the sewer line is blocked. It started yesterday.",plumbing
+the waste pipe will not flush. Can someone take a look?,plumbing
+"Good morning, the door handle is infested with insects. It started yesterday.",general
+Urgent: the cistern will not flush. It started yesterday.,plumbing
+"Hello, the curtain rail will not close. This is the second time this month.",general
+"Please help, the curtain rail is jammed. Thank you.",general
+"Good morning, the drain smells of sewage. Thank you.",plumbing
+"Hi team, the hob takes too long. This is the second time this month.",appliance
+"Hello, the stair handrail is peeling. Thank you.",general
+"Hi team, the floor tile will not open. Thank you.",general
+"Good morning, the kitchen tap is overflowing. I am home after 5pm.",plumbing
+"Hi team, the power supply is buzzing. Please send someone soon.",general
+the hob is broken. It started yesterday.,appliance
+Urgent: the door lock is worn out. This is the second time this month.,general
+"Hello, the floor tile is damaged",general
+Urgent: the oven door hinge is broken. I am home after 5pm.,appliance
+Just reporting that the oven does not heat,appliance
+"Please help, the bathtub will not drain. Thank you.",plumbing
+"Please help, the wardrobe is wobbly. This is the second time this month.",general
+"Hi team, the toilet is leaking. This is the second time this month.",plumbing
+"Hello, the toilet has low pressure",plumbing
+the switch in the corridor sparks when pressed. It started yesterday.,electrical
+"Hi team, the lamp holder is buzzing. I am home after 5pm.",general
+"Hello, the floor tile is jammed. I am home after 5pm.",general
+Urgent: the lamp holder went off with a pop. Thank you.,general
+"Hi team, the bathroom sink has burst. This is the second time this month.",plumbing
+Urgent: the lights dim whenever another switch is used. It started yesterday.,general
+the balcony railing is cracked. I am home after 5pm.,general
+"Hi team, the main entrance door closer is broken. I am home after 5pm.",general
+Urgent: the balcony railing is cracked. This is the second time this month.,general
+"Hi team, the ceiling light keeps tripping. Thank you.",general
+"Please help, the main switch smells like burning. This is the second time this month.",general
+"Please help, the cooker stopped working",appliance
+Urgent: the tumble dryer shows an error code. Thank you.,appliance
+"Please help, the curtain rail is covered in mould. This is the second time this month.",general
+Just reporting that the dryer runs but clothes stay wet,appliance
+"Hi team, the curtain rail came down from the wall. It started yesterday.",general
+"Hi team, the light fitting gave me a shock. Thank you.",general
+"Please help, the cooker hood will not start. Please send someone soon.",appliance
+Just reporting that the drain keeps dripping. Can someone take a look?,plumbing
+Urgent: the oven vibrates badly,appliance
+"Good morning, the basin is flooding the floor. Can someone take a look?",plumbing
+"Hi team, the electrical panel smells like burning plastic. I am home after 5pm.",electrical
+"Good morning, the ceiling light has no power. I am home after 5pm.",general
+the drain will not drain. Can someone take a look?,plumbing
+"Please help, the window is jammed",general
+"Please help, the front door needs replacing",general
+"Please help, the air conditioner makes a loud noise. Can someone take a look?",appliance
+Urgent: the light switch is dead after the storm. It started yesterday.,electrical
+"Hi team, the cooker is not cooling. Can someone take a look?",appliance
+"Good morning, the AC unit makes a loud noise",appliance
+Urgent: the front door came off,general
+"Hi team, the wardrobe is covered in mould. Thank you.",general
+Just reporting that the water pipe is overflowing. This is the second time this month.,plumbing
+"Hi team, the cupboard is worn out. It started yesterday.",general
+"Hi team, the basin is backing up. Can someone take a look?",plumbing
+"Hello, the balcony railing will not close. This is the second time this month.",general
+Urgent: the door lock is jammed. It started yesterday.,general
+Urgent: the water heater pipe is leaking onto the floor,plumbing
+Just reporting that the ceiling plaster needs replacing. Thank you.,general
+Just reporting that the bathtub only runs cold. Thank you.,plumbing
+"Good morning, the cooker hood shows an error code",appliance
+Urgent: the electrical panel smells like burning plastic. Can someone take a look?,general
+Urgent: the air conditioning remote does nothing and the unit stays off,appliance
+the bathtub is blocked. Can someone take a look?,plumbing
+the plug outlet near the desk is hot to touch. It started yesterday.,general
+"Hello, the dishwasher has a broken door. Please send someone soon.",appliance
+"Good morning, the cupboard is jammed. I am home after 5pm.",general
+"Hi team, the fridge makes a loud noise. It started yesterday.",appliance
+"Please help, the oven does not heat. This is the second time this month.",appliance
+"Please help, the refrigerator is broken",appliance
+Urgent: the wall socket keeps tripping. Please send someone soon.,general
+"Please help, the basin is spraying water. I am home after 5pm.",plumbing
+"Hi team, the refrigerator shows an error code. Thank you.",appliance
+"Hi team, the plug point is flickering. I am home after 5pm.",general
+"Hi team, the front door lock is stiff and hard to turn. Can someone take a look?",general
+"Please help, the AC unit stopped working. I am home after 5pm.",appliance
+"Good morning, the main switch turned black",general
+Just reporting that the faucet has low pressure. Can someone take a look?,plumbing
+Just reporting that the dryer is not spinning. It started yesterday.,appliance
+"Hello, water is dripping from the ceiling below the upstairs bathroom. This is the second time this month.",plumbing
+the basin is flooding the floor,plumbing
+the stove makes a loud noise. This is the second time this month.,appliance
+"Hello, the socket behind the sofa is sparking when I plug anything in. Thank you.",general
+the flush tank is leaking,plumbing
+"Hello, the kitchen tap is backing up. I am home after 5pm.",plumbing
+Just reporting that the wiring is flickering. This is the second time this month.,general
+"Good morning, there are cockroaches in the store cupboard",general
+water is dripping from the ceiling below the upstairs bathroom. I am home after 5pm.,plumbing
+"Good morning, the air conditioner has a broken door. It started yesterday.",appliance
+Urgent: the fridge has a broken door. I am home after 5pm.,appliance
+"Good morning, the cooker stopped working. I am home after 5pm.",appliance
+the power went out in the kitchen only. This is the second time this month.,general
+"Hello, the washing machine makes a loud noise. It started yesterday.",appliance
+the freezer takes too long. It started yesterday.,appliance
+"Hello, the dryer takes three hours for one load. Thank you.",appliance
+"Hi team, the stair handrail is covered in mould. It started yesterday.",general
+"Hello, the wall socket is sparking. Thank you.",general
+Urgent: the freezer is covered in thick ice. I am home after 5pm.,appliance
+"Good morning, the cooker does not heat. Can someone take a look?",appliance
+Urgent: the cupboard is covered in mould. Thank you.,general
+Urgent: the cooker hood has a broken door. This is the second time this month.,appliance
+"Hello, the faucet is blocked. Please send someone soon.",plumbing
+Urgent: the sink is clogged and smells bad. Please send someone soon.,plumbing
+"Good morning, the sockets in the study stopped working after a loud pop",general
+Just reporting that the fuse box is buzzing. It started yesterday.,general
+"Hi team, the bathroom sink is overflowing. Can someone take a look?",plumbing
+the water pressure is very low in the bathroom. This is the second time this month.,plumbing
+Just reporting that the kitchen tap keeps dripping. Thank you.,plumbing
+Just reporting that the floor tile is damaged. Can someone take a look?,general
+"Hi team, the circuit breaker is dead after the storm. It started yesterday.",general
+"Good morning, the flush tank is backing up. Can someone take a look?",plumbing
+Just reporting that the washing machine is not cooling. Thank you.,appliance
+Urgent: the microwave is not cooling. This is the second time this month.,appliance
+"Hello, the front door is jammed",general
+Just reporting that the oven is broken. Please send someone soon.,appliance
+Just reporting that the wiring is smoking. Thank you.,general
+"Hi team, the lights is smoking. It started yesterday.",general
+there is a damp patch growing where the pipes run. It started yesterday.,plumbing
+"Hi team, wires are hanging out of the light fitting in the hallway. It started yesterday.",general
+Just reporting that the power outlet is hot and discoloured. Can someone take a look?,general
+"Good morning, the bedroom lights keep flickering on and off. Thank you.",general
+"Hello, the stove stopped working. Can someone take a look?",appliance
+"Good morning, the washing machine stops in the middle of a cycle. It started yesterday.",appliance
+"Please help, the air conditioning remote does nothing and the unit stays off. Can someone take a look?",appliance
+I saw mice near the store room. Thank you.,general
+"Hi team, the window will not close. This is the second time this month.",general
+"Hello, the ceiling light smells like burning",electrical
+Just reporting that the stair handrail has a hole in it. Thank you.,general
+Just reporting that the window glass has a crack. Thank you.,general
+"Hi team, the dishwasher door will not close. This is the second time this month.",appliance
+"Good morning, the stair handrail is infested with insects. Please send someone soon.",general
+"Hello, the kitchen tap is overflowing. Please send someone soon.",plumbing
+"Please help, electric shock from the metal cover of the switch",general
+Urgent: the ceiling light is dead after the storm. Can someone take a look?,general
+Urgent: the wiring is dead after the storm. Please send someone soon.,general
+"Please help, the cupboard has a hole in it. Please send someone soon.",general
+the drain is backing up,plumbing
+the hob makes a loud noise. It started yesterday.,appliance
+Just reporting that the stair handrail is wobbly. It started yesterday.,general
+"Hello, the gate is cracked. I am home after 5pm.",general
+"Hi team, the light switch has exposed live wires. I am home after 5pm.",general
+the shower has burst. This is the second time this month.,plumbing
+"Hi team, smoke came out of the socket next to the bed",general
+Just reporting that the kitchen tap will not stop dripping,plumbing
+"Please help, the cistern is leaking. Please send someone soon.",plumbing
+the power outlet turned black. Can someone take a look?,general
+"Good morning, the hot water supply is backing up",plumbing
+"Hello, the toilet keeps running all night",plumbing
+"Hi team, the cistern is leaking",plumbing
+"Good morning, the extractor fan above the cooker is very loud. Can someone take a look?",appliance
+"Please help, the bathtub is spraying water. Please send someone soon.",plumbing
+"Hello, the extension point in the wall is loose and sparking. Can someone take a look?",general
+"Good morning, the faucet smells of sewage. I am home after 5pm.",plumbing
+the bathroom light does not turn on even with a new bulb. This is the second time this month.,general
+"Hello, the water pipe smells of sewage. I am home after 5pm.",plumbing
+"Good morning, the oven does not heat up. This is the second time this month.",appliance
+"Hello, the balcony railing is covered in mould. Can someone take a look?",general
+Urgent: the lights has no power. Thank you.,general
+"Good morning, the plug point smells like burning",electrical
+"Good morning, the sewer line keeps dripping. Please send someone soon.",plumbing
+"Hi team, the stair handrail has a hole in it. I am home after 5pm.",general
+"Please help, the wiring gave me a shock. Can someone take a look?",electrical
+"Please help, the fridge vibrates badly. This is the second time this month.",appliance
+"Hi team, the oven does not heat up. Thank you.",appliance
+Just reporting that the water tank overflow is running down the wall. Please send someone soon.,plumbing
+"Hi team, the electrical panel is hot and discoloured. This is the second time this month.",general
+the wall paint will not close. Please send someone soon.,general
+"Hi team, the plug point has exposed live wires",general
+Urgent: the kitchen tap is flooding the floor. Thank you.,plumbing
+"Please help, the fuse box is sparking. This is the second time this month.",general
+"Hi team, the carpet has a hole in it. Can someone take a look?",general
+"Hi team, the refrigerator takes too long. Thank you.",appliance
+Urgent: the carpet is loose,general
+the mosquito net on the window is ripped. This is the second time this month.,general
